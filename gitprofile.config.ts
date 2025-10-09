@@ -25,7 +25,7 @@ const CONFIG = {
       },
       manual: {
         // Properties for manually specifying projects
-        projects: ['Woojin/gitprofile', 'arifszn/pandora'], // List of repository names to display. example: ['arifszn/my-project1', 'arifszn/my-project2']
+        projects: ['Woojin/gitprofile', 'Woojin/pandora'], // List of repository names to display. example: ['arifszn/my-project1', 'arifszn/my-project2']
       },
     },
     external: {
@@ -55,10 +55,10 @@ const CONFIG = {
   social: {
     linkedin: '',
     x: '',
-    mastodon: 'woojin@mastodon.social',
+    mastodon: '',
     researchGate: '',
     facebook: '',
-    instagram: 'woojin',
+    instagram: '@w._.j.n',
     reddit: '',
     threads: '',
     youtube: '', // example: 'pewdiepie'
@@ -68,11 +68,11 @@ const CONFIG = {
     medium: '',
     dev: '',
     stackoverflow: '', // example: '1/jeff-atwood'
-    discord: '',
+    discord: 'clam0713@naver.com',
     telegram: '',
-    website: 'https://www.woojin.com',
-    phone: '',
-    email: 'woojin@gmail.com',
+    website: '',
+    phone: '+82 10-3915-7355',
+    email: 'woojinjungjung@gmail.com',
   },
   resume: {
     fileUrl:
