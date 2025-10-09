@@ -348,6 +348,11 @@ interface Config {
   hobbies?: Array<string>;
 
   /**
+   * Favorite movies list
+   */
+  favoriteMovies?: Array<string>;
+
+  /**
    * Experience list
    */
   experiences?: Array<Experience>;

@@ -132,6 +132,7 @@ export interface SanitizedConfig {
   resume: SanitizedResume;
   skills: Array<string>;
   hobbies: Array<string>;
+  favoriteMovies: Array<string>;
   experiences: Array<SanitizedExperience>;
   educations: Array<SanitizedEducation>;
   certifications: Array<SanitizedCertification>;
