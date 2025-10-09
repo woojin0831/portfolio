@@ -29,7 +29,6 @@ import ExternalProjectCard from './external-project-card';
 import BlogCard from './blog-card';
 import Footer from './footer';
 import PublicationCard from './publication-card';
-import FavoriteMovieCard from './favorite-movie-card';
 
 /**
  * Renders the GitProfile component.
@@ -260,12 +259,6 @@ const GitProfile = ({ config }: { config: Config }) => {
                     <PublicationCard
                       loading={loading}
                       publications={sanitizedConfig.publications}
-                    />
-                  )}
-                  {sanitizedConfig.favoriteMovies.length !== 0 && (
-                    <FavoriteMovieCard
-                      loading={loading}
-                      movies={sanitizedConfig.favoriteMovies}
                     />
                   )}
                   {sanitizedConfig.projects.external.projects.length !== 0 && (
