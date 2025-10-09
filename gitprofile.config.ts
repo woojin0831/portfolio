@@ -81,36 +81,20 @@ const CONFIG = {
   skills: [
     'Python',
     'JavaScript',
-    'Node.js',
-    'Nest.js',
+    'R.Studio',
     'MySQL',
     'Git',
 
   ],
-  experiences: [
-    {
-      company: 'Company Name',
-      position: 'Position',
-      from: 'September 2021',
-      to: 'Present',
-      companyLink: 'https://example.com',
-    },
-    {
-      company: 'Company Name',
-      position: 'Position',
-      from: 'July 2019',
-      to: 'August 2021',
-      companyLink: 'https://example.com',
-    },
+  hobbies: [
+    'Photography',
+    'Reading',
+    'Gaming',
+    'Traveling',
+    'Cooking',
   ],
-  certifications: [
-    {
-      name: 'Lorem ipsum',
-      body: 'Lorem ipsum dolor sit amet',
-      year: 'March 2022',
-      link: 'https://example.com',
-    },
-  ],
+  experiences: [],
+  certifications: [],
   educations: [
     {
       institution: 'Sehwa High School',

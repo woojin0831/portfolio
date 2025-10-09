@@ -87,6 +87,7 @@ export const getSanitizedConfig = (
         fileUrl: config?.resume?.fileUrl || '',
       },
       skills: config?.skills || [],
+      hobbies: config?.hobbies || [],
       experiences:
         config?.experiences?.filter(
           (experience) =>
