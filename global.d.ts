@@ -343,6 +343,11 @@ interface Config {
   skills?: Array<string>;
 
   /**
+   * Hobby list
+   */
+  hobbies?: Array<string>;
+
+  /**
    * Experience list
    */
   experiences?: Array<Experience>;
