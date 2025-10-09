@@ -80,7 +80,6 @@ const CONFIG = {
   },
   skills: [
     'Python',
-    'JavaScript',
     'R.Studio',
     'MySQL',
     'Git',
